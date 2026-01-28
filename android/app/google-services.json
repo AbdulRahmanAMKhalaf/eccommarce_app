@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "464694203528",
+    "project_id": "noteapp-71255",
+    "storage_bucket": "noteapp-71255.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:464694203528:android:27585081e058674dd87b3d",
+        "android_client_info": {
+          "package_name": "com.example.quickmind_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoRuMt5BV4tyc_cFKUPJXUeYZLB_unmMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

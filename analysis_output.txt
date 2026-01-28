@@ -1,0 +1,14 @@
+Analyzing eccommarce_app...                                     
+
+  error - The return type '_NoteEntity' of the redirected constructor isn't a subtype of 'NoteEntity' - lib\src\create_note\domain\entity\note.dart:16:8 - redirect_to_invalid_return_type
+  error - Missing concrete implementation of 'mixin _$NoteModel on Object.toJson' - lib\src\create_note\domain\entity\note.freezed.dart:214:7 - non_abstract_class_inherits_abstract_member
+  error - '_NoteEntity.copyWith' ('_$NoteEntityCopyWith<_NoteEntity> Function()') isn't a valid override of '_$NoteModel.copyWith' ('$NoteModelCopyWith<NoteModel> Function()') - lib\src\create_note\domain\entity\note.freezed.dart:230:39 - invalid_override
+  error - The argument type 'NoteEntity' can't be assigned to the parameter type 'NoteModel'.  - lib\src\create_note\presentation\bloc\note_bloc.freezed.dart:261:36 - argument_type_not_assignable
+  error - The argument type 'NoteModel' can't be assigned to the parameter type 'NoteEntity'.  - lib\src\create_note\presentation\bloc\note_bloc.freezed.dart:262:39 - argument_type_not_assignable
+  error - The argument type 'NoteEntity' can't be assigned to the parameter type 'NoteModel'.  - lib\src\create_note\presentation\bloc\note_bloc.freezed.dart:336:36 - argument_type_not_assignable
+  error - The argument type 'NoteModel' can't be assigned to the parameter type 'NoteEntity'.  - lib\src\create_note\presentation\bloc\note_bloc.freezed.dart:337:39 - argument_type_not_assignable
+   info - Uses 'await' on an instance of 'Object', which is not a subtype of 'Future' - lib\src\home\bloc\home_bloc.dart:17:4 - await_only_futures
+  error - The argument type 'Future<Null> Function()' can't be assigned to the parameter type 'Object? Function(_Started)'.  - lib\src\home\bloc\home_bloc.dart:18:14 - argument_type_not_assignable
+  error - The argument type 'Future<Null> Function()' can't be assigned to the parameter type 'Object? Function(_GetNotes)'.  - lib\src\home\bloc\home_bloc.dart:21:18 - argument_type_not_assignable
+  error - The argument type 'Future<Null> Function()' can't be assigned to the parameter type 'Object? Function(_AddPinnedNote)'.  - lib\src\home\bloc\home_bloc.dart:24:20 - argument_type_not_assignable
+

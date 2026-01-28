@@ -1,0 +1,8 @@
+Analyzing eccommarce_app...                                     
+
+warning - Unused import: 'package:quickmind_app/src/create_note/data/model/create_note/note_model.dart' - lib\src\create_note\domain\entity\note.dart:2:8 - unused_import
+   info - Uses 'await' on an instance of 'Object', which is not a subtype of 'Future' - lib\src\home\bloc\home_bloc.dart:17:4 - await_only_futures
+  error - The argument type 'Future<Null> Function()' can't be assigned to the parameter type 'Object? Function(_Started)'.  - lib\src\home\bloc\home_bloc.dart:18:14 - argument_type_not_assignable
+  error - The argument type 'Future<Null> Function()' can't be assigned to the parameter type 'Object? Function(_GetNotes)'.  - lib\src\home\bloc\home_bloc.dart:21:18 - argument_type_not_assignable
+  error - The argument type 'Future<Null> Function()' can't be assigned to the parameter type 'Object? Function(_AddPinnedNote)'.  - lib\src\home\bloc\home_bloc.dart:24:20 - argument_type_not_assignable
+
